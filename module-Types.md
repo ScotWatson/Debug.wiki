@@ -3,6 +3,7 @@ The "Types" module is provided to allow easy type checking of values. As such, t
 
 # function isObject
 Returns true if the argument if an object; otherwise, returns false.
+
 Note: Returns false on null. Making "typeof null" evaluate to "object" is generally considered a historical mistake.
 
 # function isSimpleObject
@@ -16,29 +17,29 @@ Note: Objects of type Number are also considered numbers. BigInts are not consid
 Returns true if the argument is a bigint; otherwise, returns false.
 Note: Objects of type BigInt are also considered bigints.
 
-# function isBoolean(arg) {
+# function isBoolean
 Returns true if the argument is a boolean; otherwise, returns false.
 Note: Objects of type Boolean are also considered booleans.
 
-# function isString(arg) {
+# function isString
 Returns true if the argument is a string; otherwise, returns false.
 Note: Objects of type String are also considered strings.
 
-# function isSymbol(arg) {
+# function isSymbol
 Returns true if the argument is a symbol; otherwise, returns false.
 Note: Objects of type Symbol are also considered symbols.
 
-# function isUndefined(arg) {
+# function isUndefined
 Returns true if the argument is the value undefined; otherwise, returns false.
 
-# function isNull(arg) {
+# function isNull
 Returns true if the argument is the value null; otherwise, returns false.
 
-# function isInvocable(arg) {
+# function isInvocable
 Returns true if the argument is able to be invoked; otherwise, returns false.
 
-# function isInteger(arg) {
+# function isInteger
 Returns true if the argument is an integer; otherwise, returns false.
 
-# function isArray(arg) {
+# function isArray
 Returns true if the argument is an Array; otherwise, returns false.
